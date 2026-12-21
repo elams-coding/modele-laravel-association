@@ -1,58 +1,93 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<p align="right"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="200" alt="Laravel Logo"></a></p>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# Les Liens du Quartier
 
-## About Laravel
+**Site web d'une association fictive développé avec Laravel.**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Présentation du projet
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Les Liens du Quartier est un projet de développement web ayant pour objectif de concevoir le site internet d'une association fictive à vocation sociale et solidaire.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Ce projet personnel a été réalisé dans le cadre de la constitution de mon portfolio et de la présentation de mes compétences sur GitHub. Il me permet de mettre en pratique mes connaissances en développement web à travers un projet concret, inspiré des besoins et des problématiques que pourrait rencontrer une véritable association.
 
-## Learning Laravel
+L'ensemble du contenu relatif à l'association, à ses membres, à ses activités et à son fonctionnement est fictif.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Objectifs
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Ce projet a plusieurs objectifs :
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- **Démontrer mes compétences techniques** à travers la conception et le développement d'une application web complète.
+- **Mettre en pratique Laravel** et ses différentes fonctionnalités : routage, contrôleurs, modèles, migrations, authentification et gestion des données.
+- **Concevoir une interface utilisateur** claire, accessible, responsive et adaptée aux besoins d'une association.
+- **Développer des fonctionnalités métier** répondant à des besoins associatifs concrets.
+- **Appliquer de bonnes pratiques de développement** en matière d'organisation du code, de sécurité, de maintenabilité et de qualité logicielle.
+- **Constituer un projet présentable** dans le cadre de mon portfolio et de mon parcours professionnel.
 
-## Agentic Development
+## Technologies utilisées
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+Le projet repose principalement sur les technologies suivantes :
+
+- **PHP** : langage de programmation côté serveur.
+- **Laravel** : framework PHP utilisé pour développer l'application.
+- **JavaScript** : gestion des interactions côté client.
+- **Tailwind CSS** : conception et mise en forme de l'interface utilisateur.
+- **MySQL** : système de gestion de base de données relationnelle.
+
+La liste des technologies pourra évoluer au fil du développement.
+
+## Fonctionnalités envisagées
+
+Le site a vocation à proposer plusieurs fonctionnalités :
+
+- Présentation de l'association et de ses missions.
+- Présentation des activités et des actions menées.
+- Publication d'actualités.
+- Calendrier des événements.
+- Informations relatives à l'adhésion.
+- Formulaire de contact.
+- Espace d'administration pour gérer les contenus et les informations de l'association.
+
+Ces fonctionnalités constituent une orientation générale du projet et pourront être enrichies progressivement.
+
+## Contexte du projet
+
+Les Liens du Quartier est une association entièrement fictive créée dans un objectif de démonstration technique.
+
+Ce projet ne représente aucune association réelle et n'est affilié à aucun organisme existant.
+
+Les informations, coordonnées, personnes, événements et données présentés sur le site sont inventés.
+
+## Installation
+
+Les instructions d'installation et de configuration seront détaillées au fur et à mesure de l'évolution du projet.
+
+Pour initialiser l'environnement de développement :
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone git@github.com:elams-coding/modele-laravel-association.git
+cd modele-association
+composer install
+cp .env.example .env
+php artisan key:generate
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Configurer ensuite les paramètres de connexion à la base de données dans le fichier `.env`, puis exécuter :
 
-## Contributing
+```bash
+php artisan migrate
+npm install
+npm run build
+php artisan serve
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Documentation
 
-## Code of Conduct
+La documentation complémentaire du projet est disponible dans le dossier `docs/`.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- [`docs/ABOUT.md`](docs/ABOUT.md) : présentation générale de l'association fictive, de ses missions et de son fonctionnement.
 
-## Security Vulnerabilities
+## Licence
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Ce projet est distribué sous licence MIT.
 
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Consultez le fichier [`LICENSE.md`](LICENSE.md) pour connaître les conditions de réutilisation, de modification et de distribution du code source.
