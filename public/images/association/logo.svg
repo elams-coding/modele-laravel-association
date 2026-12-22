@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Les Liens du Quartier">
+  <g fill="none" stroke-width="10">
+    <circle cx="60" cy="43" r="27" stroke="#153F70"/>
+    <circle cx="43" cy="73" r="27" stroke="#3986B9"/>
+    <circle cx="77" cy="73" r="27" stroke="#72AD55"/>
+  </g>
+  <circle cx="60" cy="63" r="9" fill="#E9B85D"/>
+</svg>
